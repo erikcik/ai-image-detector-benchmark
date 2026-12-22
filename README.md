@@ -2,7 +2,7 @@
 
 [![SightEngine's public demo labels the processed observatory image Likely AI-generated at 86%](evidence/observatory-processed.png)](evidence/observatory-processed.png)
 
-On December 22, 2026, SightEngine's public demo gave both photorealistic AI images lower GenAI scores after processing. **Both verdicts remained “Likely AI-generated.”** The screenshot shows the largest observed drop, from 98% to 86%.
+This December 22, 2026 public-demo comparison used the `sebp` processor. Upfit Image Fixer is outside the scope of these two measurements. SightEngine gave both photorealistic AI images lower GenAI scores after processing, and **both verdicts remained “Likely AI-generated.”** The screenshot shows the largest observed drop, from 98% to 86%.
 
 ## Results
 
