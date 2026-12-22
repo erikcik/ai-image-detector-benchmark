@@ -4,6 +4,10 @@
 
 This December 22, 2026 public-demo comparison used the `sebp` processor. Upfit Image Fixer is outside the scope of these two measurements. SightEngine gave both photorealistic AI images lower GenAI scores after processing, and **both verdicts remained “Likely AI-generated.”** The screenshot shows the largest observed drop, from 98% to 86%.
 
+**Education-only research.** Read the [case study](report/README.md) or
+[download the PDF](report/sightengine-case-study.pdf) for the separate six-image
+Upfit Image Fixer API measurement and the limits of both comparisons.
+
 ## Results
 
 | Image | Before | After | Change | Verdict changed? |
